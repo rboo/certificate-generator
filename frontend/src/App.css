@@ -1,0 +1,241 @@
+.app-layout {
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    gap: 32px;
+    width: 100%;
+    min-height: calc(100vh - 100px);
+    padding: 32px;
+}
+
+.form-panel {
+    min-width: 0;
+}
+
+.form-panel section {
+    width: 100%;
+}
+
+.form-panel h2 {
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.form-panel section > div {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.form-panel label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-panel input {
+    width: 100%;
+    min-width: 0;
+    height: 36px;
+    padding: 6px 10px;
+    border: 1px solid #c7c7c7;
+    border-radius: 6px;
+    font-size: 14px;
+    background: white;
+}
+
+.form-panel input:focus {
+    outline: none;
+    border-color: #555;
+}
+
+.form-panel p {
+    margin: 8px 0 18px;
+    font-size: 13px;
+    color: #666;
+}
+
+.preview-panel {
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.preview-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.document-page {
+    width: 210mm;
+    height: 297mm;
+    box-sizing: border-box;
+    background: white;
+    padding: 20mm;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.certificate-header {
+    width: 100%;
+    text-align: center;
+}
+
+.certificate-top {
+    display: grid;
+    grid-template-columns: 80px 1fr 80px;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.certificate-logo {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.certificate-top h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+.certificate-header h2 {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.certificate-number {
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.certificate-body {
+    margin-top: 18px;
+    font-size: 11px;
+    line-height: 1.35;
+    text-align: left;
+}
+
+.certificate-body p {
+    margin: 0 0 12px;
+}
+
+.commercial-name {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 14px 0 !important;
+}
+
+.location-line,
+.district-line,
+.applicant-line,
+.applicant-name {
+    margin: 8px 0 !important;
+}
+
+.location-line {
+    margin-top: 4px !important;
+}
+
+.location-hint,
+.applicant-hint {
+    text-align: center;
+    font-size: 8px;
+    margin: -5px 0 8px !important;
+}
+
+.applicant-name {
+    text-align: center;
+    font-size: 12px;
+}
+
+.district-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.district-line strong {
+    text-decoration: underline;
+}
+
+.certification-intro {
+    margin-top: 18px !important;
+    line-height: 1.4;
+}
+
+.certificate-details {
+    margin-top: 14px;
+}
+
+.certificate-details p {
+    margin: 8px 0 !important;
+}
+
+.editable-value {
+    font-weight: 700;
+}
+
+.certificate-resolution {
+    margin: 8px 0 !important;
+}
+
+.validity-location {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 14px;
+    font-size: 11px;
+}
+
+.certificate-dates {
+    margin-top: 18px;
+}
+
+.date-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 9px;
+}
+
+.date-row span {
+    font-weight: 700;
+}
+
+.date-format {
+    font-size: 8px;
+    margin-left: 4px;
+    margin-top: 2px;
+}
+
+.certificate-warning {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 10px;
+    font-style: italic;
+    line-height: 1.35;
+}
+
+.certificate-notes {
+    margin-top: 18px;
+    font-size: 9px;
+    line-height: 1.35;
+}
+
+.certificate-notes p {
+    margin: 6px 0;
+}
+
+.notes-title {
+    font-weight: 700;
+    margin-bottom: 8px !important;
+}
