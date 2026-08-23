@@ -2,24 +2,11 @@ import { useState } from 'react'
 import './App.css'
 
 
+
 import FormularioCertificado from './components/FormularioCertificado'
 import PreviewCertificado from './components/PreviewCertificado'
-
-interface CertificadoData {
-    certificado: string
-    comercial: string
-    ubicacion: string
-    razon: string
-    nombre: string
-    aforo: string
-    giro: string
-    expe: string
-    area: string
-    re: string
-    emision: string
-    renovacion: string
-    caducidad: string
-}
+import type { CertificadoData } from './types/certificado'
+import { generarCertificado } from './pdf/generarCertificado'
 
 function App() {
 
@@ -49,10 +36,36 @@ function App() {
         }))
     }
 
+    const handleGenerarPDF = async () => {
+        const elemento = document.getElementById(
+            'certificado-documento',
+        )
+
+        if (!elemento) {
+            alert('No se encontró el certificado.')
+            return
+        }
+
+        const numero =
+            certificadoData.certificado || 'sin-numero'
+
+        await generarCertificado(
+            elemento,
+            `certificado-${numero}-2026.pdf`,
+        )
+    }
+
     return (
         <main>
             <h1>Generador de Certificados</h1>
             <p>Municipalidad Provincial del Santa</p>
+
+            <button
+                type="button"
+                onClick={handleGenerarPDF}
+            >
+                Generar PDF
+            </button>
 
             <div className="app-layout">
                 <section className="form-panel">
