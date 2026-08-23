@@ -69,11 +69,12 @@
 }
 
 .document-page {
+    position: relative;
+
     width: 210mm;
-    height: 297mm;
-    box-sizing: border-box;
+    min-height: 297mm;
     background: white;
-    padding: 20mm;
+    padding: 18mm 20mm 20mm;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
 }
 
@@ -84,41 +85,43 @@
 
 .certificate-top {
     display: grid;
-    grid-template-columns: 80px 1fr 80px;
+    grid-template-columns: 90px 1fr 90px;
     align-items: center;
-    gap: 12px;
+    gap: 18px;
     width: 100%;
+    margin-bottom: 5px;
 }
 
 .certificate-logo {
-    width: 70px;
-    height: 70px;
+    width: 82px;
+    height: 82px;
     object-fit: contain;
 }
 
 .certificate-top h1 {
     margin: 0;
     text-align: center;
-    font-size: 16px;
+    font-size: 20px;
     line-height: 1.1;
     font-weight: 700;
+    white-space: nowrap;
 }
 
 .certificate-header h2 {
-    margin: 0;
-    font-size: 13px;
-    line-height: 1.25;
+    margin: 2px 0 0;
+    font-size: 16px;
+    line-height: 1.2;
     font-weight: 700;
 }
 
 .certificate-number {
     margin-top: 10px;
-    font-size: 15px;
+    font-size: 16px;
     font-weight: 700;
 }
 
 .certificate-body {
-    margin-top: 18px;
+    margin-top: 28px;
     font-size: 11px;
     line-height: 1.35;
     text-align: left;
@@ -132,7 +135,7 @@
     text-align: center;
     font-size: 16px;
     font-weight: 500;
-    margin: 14px 0 !important;
+    margin: 24px 0 !important;
 }
 
 .location-line,
@@ -143,7 +146,7 @@
 }
 
 .location-line {
-    margin-top: 4px !important;
+    margin-top: 10px !important;
 }
 
 .location-hint,
@@ -160,8 +163,9 @@
 
 .district-line {
     display: flex;
-    justify-content: space-between;
-    gap: 12px;
+    justify-content: flex-start;
+    gap: 24px;
+    white-space: nowrap;
 }
 
 .district-line strong {
@@ -169,7 +173,7 @@
 }
 
 .certification-intro {
-    margin-top: 18px !important;
+    margin-top: 14px !important;
     line-height: 1.4;
 }
 
@@ -178,7 +182,7 @@
 }
 
 .certificate-details p {
-    margin: 8px 0 !important;
+    margin: 4px 0 !important;
 }
 
 .editable-value {
@@ -186,18 +190,19 @@
 }
 
 .certificate-resolution {
-    margin: 8px 0 !important;
+    margin: 6px 0 !important;
 }
 
 .validity-location {
     display: flex;
     justify-content: space-between;
-    margin-top: 14px;
+    align-items: baseline;
+    margin-top: 10px;
     font-size: 11px;
 }
 
 .certificate-dates {
-    margin-top: 18px;
+    margin-top: 14px;
 }
 
 .date-row {
@@ -212,13 +217,13 @@
 }
 
 .date-format {
-    font-size: 8px;
+    font-size: 7px;
     margin-left: 4px;
     margin-top: 2px;
 }
 
 .certificate-warning {
-    margin-top: 24px;
+    margin-top: 28px;
     text-align: center;
     font-size: 10px;
     font-style: italic;
@@ -238,4 +243,61 @@
 .notes-title {
     font-weight: 700;
     margin-bottom: 8px !important;
+}
+
+.applicant-line {
+    margin-top: 14px !important;
+}
+
+.certification-statement {
+    margin-top: 22px !important;
+    line-height: 1.4;
+}
+
+.aforo-row {
+    margin: 8px 0 0 !important;
+}
+
+.aforo-letras {
+    margin-left: 8px;
+    font-weight: 700;
+}
+
+.aforo-labels {
+    font-size: 8px;
+    margin: 0 0 8px !important;
+    text-align: center;
+}
+
+.certificate-border {
+    position: absolute;
+    inset: 7mm;
+    pointer-events: none;
+    z-index: 0;
+    border: 6px solid #990000;
+}
+
+.certificate-watermark {
+    position: absolute;
+    width: 155mm;
+    height: 155mm;
+    object-fit: contain;
+    left: 50%;
+    top: 57%;
+    transform: translate(-50%, -50%);
+    opacity: 0.08;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.certificate-header,
+.certificate-body,
+.document-page > p,
+.document-page > div:not(.certificate-border) {
+    position: relative;
+    z-index: 1;
+}
+
+.certificate-details .certificate-resolution {
+    margin-top: 4px !important;
 }

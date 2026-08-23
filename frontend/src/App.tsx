@@ -12,7 +12,6 @@ interface CertificadoData {
     razon: string
     nombre: string
     aforo: string
-    aforoLetras: string
     giro: string
     expe: string
     area: string
@@ -31,7 +30,6 @@ function App() {
         razon: '',
         nombre: '',
         aforo: '',
-        aforoLetras: '',
         giro: '',
         expe: '',
         area: '',
